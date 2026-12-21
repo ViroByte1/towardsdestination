@@ -5,11 +5,12 @@ import Image from "next/image";
 import { X, ChevronLeft, ChevronRight } from "lucide-react";
 
 const POPUP_MEDIA = [
-  { type: "image", src: "/popup/IMG_2669.PNG" },
-  { type: "image", src: "/popup/IMG_2717.PNG" },
-  { type: "image", src: "/popup/IMG_2719.PNG" },
-  { type: "image", src: "/popup/IMG_2732.PNG" },
-  { type: "image", src: "/popup/IMG_2750.PNG" },
+  { type: "image", src: "/popup/IMG_7468.PNG" },
+  { type: "image", src: "/popup/IMG_7499.PNG" },
+  { type: "image", src: "/popup/IMG_7913.PNG" },
+  { type: "image", src: "/popup/IMG_8177.PNG" },
+  { type: "image", src: "/popup/IMG_8193.PNG" },
+  { type: "image", src: "/popup/IMG_8206.PNG" },
   { type: "video", src: "/popup/8.MP4" },
 ] as const;
 
